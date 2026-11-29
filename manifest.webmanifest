@@ -1,7 +1,7 @@
 {
   "name": "Tessera",
   "short_name": "Tessera",
-  "description": "Turn a photo into a stained glass pattern that prints at full size.",
+  "description": "Turn a photo into a stained glass or mosaic pattern that prints at full size.",
   "lang": "en-AU",
   "start_url": "./",
   "scope": "./",

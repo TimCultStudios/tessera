@@ -1,6 +1,9 @@
-assets/html2canvas-C4XtydRn.js
-assets/index-Cl-zdBEi.css
-assets/index-T95PGwGG.js
-assets/index.es-DtMcLQTL.js
+assets/html2canvas-C2n2nBuZ.js
+assets/index-1xiEU_s9.css
+assets/index-C6-CAVsk.js
+assets/index.es-CaisLlhP.js
 assets/purify.es-BQJV6A36.js
-assets/worker-C-jmamcr.js
+assets/regions-CfTQAPtk.js
+assets/sample.worker-CMpuF1Ml.js
+assets/tiles-DooDPrQQ.js
+assets/worker-D8YTBihA.js
